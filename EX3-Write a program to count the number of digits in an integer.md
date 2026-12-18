@@ -1,30 +1,23 @@
-# Ex3 Count the Number of Digits in an Integer
-
-## Date: 22/10/2026 
-
+# EX3 Write a program to count the number of digits in an integer.
+## DATE:10-11-2026
 ## AIM:
-To write a Java program to count the number of digits in an integer.
+To write a C program to implement Tower of Hanoi
 
 ## Algorithm
 1. Start the program.
-
-2. Read an integer num from the user.
-
-3. Initialize count = 0.
-
-4. If num is 0, set count = 1.
-
-5. Otherwise, repeatedly divide num by 10 and increment count until num becomes 0.
-
-6. Print count and stop.
+2. Declare an integer variable n and count = 0.
+3. Read the integer number n from the user.
+4. If n is 0, then the count of digits is 1.
+5. Otherwise, Repeat the steps while n is not equal to 0. Divide n by 10. Increment count by 1.
+6. Display the value of count.
+7. Stop the program. 
 
 ## Program:
-
-```java
+```
 /*
-Program to count the number of digits in an integer
-Developed by: Shailesh Kumar G
-Register Number: 212224220093
+Program to to count the number of digits in an integer
+Developed by: Mohamed Athif Rahuman J
+RegisterNumber: 212223220058
 */
 
 import java.util.Scanner;
@@ -32,29 +25,21 @@ import java.util.Scanner;
 public class CountDigits {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
-        // Read the number from user
-        int num = sc.nextInt();
-        int count = 0;
-
-        // Count digits
-        if (num == 0) {
-            count = 1;
-        } else {
-            while (num != 0) {
-                count++;
-                num /= 10;
-            }
+        int n=sc.nextInt();
+        String a=String.valueOf(n);
+        int count=0;
+        for(int i=0;i<a.length();i++){
+            count++;
         }
-
         System.out.println("Number of digits: " + count);
     }
 }
 ```
 
 ## Output:
+<img width="619" height="238" alt="image" src="https://github.com/user-attachments/assets/2578b19a-e8d1-4ce8-83c7-5c6f3065d81b" />
 
-![Image](3.png)
+
 
 ## Result:
-Thus, the Java program to count the number of digits in an integer is implemented successfully.
+Thus, the Java program to to count the number of digits in an integer is implemented successfully.
