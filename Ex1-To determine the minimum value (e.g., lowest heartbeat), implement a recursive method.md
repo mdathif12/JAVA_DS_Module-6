@@ -1,59 +1,42 @@
-# Ex1 To determine the minimum value (e.g., lowest heartbeat), implement a recursive method
-
-## Date: 22/10/2026 
-
+# EX 1
+## You’re creating a health monitoring device which stores several sensor readings in an array. To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
+## DATE: 23.10.2006
 ## AIM:
-To write a Java program To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
+To write a JAVA program To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
 
 ## Algorithm
-1. Start
-
-2. Read the number of sensor readings n
-
-3. Read n sensor readings into an array arr[]
-
-4. Call a recursive function findMin(arr, n) to find the minimum value
-
-  Base case: If array size is 1, return the only element
-
-  Recursive case: Compare the last element with the minimum of the rest
-
-5. Display the minimum value
-
-6. Stop
+1. Start the program.  
+2. Read the number of elements and store them in an array.  
+3. Define a recursive function `findMin()` that compares elements to find the minimum.  
+4. Base condition: If the array has one element, return that element.  
+5. Recursive step: Compare the last element with the minimum of the rest of the array and return the smaller one.  
+6. Display the minimum value.  
+7. Stop the program.   
 
 ## Program:
-
 ```java
 /*
 Program To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
-Developed by: Shailesh Kumar G
-Register Number: 212224220093
+Developed by: Mohamed Athif Rahuman J
+Register Number: 212223220058
 */
 
 import java.util.*;
 
 public class Main {
-    static int getMin(int[] arr, int i, int n)
-    {
-        // Type Your Code Here
+    static int getMin(int[] arr, int i, int n) {
         if (i == n - 1) {
             return arr[i];
         }
-
-        // Recursive call to find minimum in remaining array
         int minRest = getMin(arr, i + 1, n);
-
-        // Return smaller value
         return Math.min(arr[i], minRest);
-
     }
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] arr = new int[n];
-        for(int i=0; i<n; i++) {
+        for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
         System.out.println(getMin(arr, 0, n));
@@ -62,8 +45,9 @@ public class Main {
 ```
 
 ## Output:
+<img width="405" height="177" alt="image" src="https://github.com/user-attachments/assets/22087b27-b119-42b0-90cc-cd6e365863d6" />
 
-![Image](1.png)
+
 
 ## Result:
-Thus, the Java program to determine the minimum value (e.g., lowest heartbeat) using a recursive method is implemented successfully.
+Thus the JAVA program to find the minimum value (e.g., lowest heartbeat), implement a recursive method has implemented successfully.
